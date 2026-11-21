@@ -1,4 +1,4 @@
-import { defineConfig } from "vite-plus";
+import { configDefaults, defineConfig } from "vite-plus";
 
 import fmt from "./oxfmt.config.js";
 import lint from "./oxlint.config.js";
@@ -17,6 +17,7 @@ export default defineConfig({
     "*": "vp check --fix",
   },
   test: {
+    exclude: [...configDefaults.exclude, ".agents/repos/**"],
     globalSetup: ["tests/build.ts"],
   },
 });
