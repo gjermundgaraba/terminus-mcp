@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changes
+
+- The container image runs Node `26.13.1`, where it ran `26.13.0`, and `engines.node` is `>=26.13.1`: the November 2026 Node security release fixes 16 CVEs, 7 of them High, in TLS and HTTP/2.
+
 ## 0.7.2
 
 Built on Effect `4.1.3` and `@gjermundgaraba/effect-actions` `0.31.0`. The container image runs on a refreshed Node `26.13.0` base image.
