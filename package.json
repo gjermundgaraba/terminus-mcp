@@ -28,7 +28,7 @@
     "check": "vp check",
     "dev": "vpx src/index.ts",
     "dev:http": "vpx src/http.ts",
-    "prepare": "vp config && effect-tsgo patch --no-typescript --oxlint",
+    "prepare": "vp config && effect-tsgo patch --no-typescript --oxlint --tsrs",
     "prepublishOnly": "vp pack",
     "ready": "vp check && vp test && vp pack",
     "start": "node dist/index.mjs",
