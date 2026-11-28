@@ -9,7 +9,7 @@ peerDependencyRules:
   allowedVersions:
     vitest: "*"
 catalog:
-  "@clanker-stuff/oxlint-config": 0.5.1
+  "@clanker-stuff/oxlint-config": 0.6.0
   "@effect/platform-node": 4.1.7
   "@effect/tsgo": 0.73.7
   "@effect/vitest": 4.1.7
