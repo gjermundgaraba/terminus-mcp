@@ -31,6 +31,12 @@ jobs:
       - run: vp run ready
       - name: Check that the build left the tree clean
         run: git diff --exit-code
+      - name: Check that the Dockerfile's node image is .node-version
+        run: |
+          if grep '^FROM node:' Dockerfile | grep -v "^FROM node:$(cat .node-version)-"; then
+            echo "::error file=Dockerfile::The node image tag differs from .node-version"
+            exit 1
+          fi
 
   image:
     needs: check
