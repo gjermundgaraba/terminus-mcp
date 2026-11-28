@@ -13,7 +13,7 @@ peerDependencyRules:
 catalog:
   "@clanker-stuff/oxlint-config": 0.5.1
   "@effect/platform-node": 4.1.7
-  "@effect/tsgo": 0.67.7
+  "@effect/tsgo": 0.73.7
   "@effect/vitest": 4.1.7
   "@gjermundgaraba/effect-actions": 0.31.0
   effect: 4.1.7
