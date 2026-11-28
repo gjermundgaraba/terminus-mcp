@@ -9,16 +9,16 @@ peerDependencyRules:
   allowedVersions:
     vitest: "*"
 catalog:
-  "@clanker-stuff/oxlint-config": 0.5.1
+  "@clanker-stuff/oxlint-config": 0.6.0
   "@effect/platform-node": 4.1.7
   "@effect/tsgo": 0.73.7
   "@effect/vitest": 4.1.7
-  "@gjermundgaraba/effect-actions": 0.31.0
+  "@gjermundgaraba/effect-actions": 0.39.0
   effect: 4.1.7
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vite-plus: 1.8.0
   vitest: 5.1.1
-  ultracite: 8.1.1
+  ultracite: 8.3.1
 catalogMode: prefer
 saveExact: true
 minimumReleaseAge: 1440

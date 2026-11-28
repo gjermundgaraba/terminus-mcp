@@ -10,4 +10,4 @@ CI builds the container image on every run. Every push to `main` also publishes 
 
 ## Dependencies
 
-Dependabot keeps the SHA-pinned actions in `.github/workflows` current. It leaves npm dependencies alone on purpose: they move by hand, through the catalog in `pnpm-workspace.yaml`.
+Dependabot keeps the SHA-pinned actions in `.github/workflows` and the Dockerfile's base image digest current. CI fails when an action's SHA and its version comment disagree, and when the Dockerfile's `node` tag is not `.node-version`, so a Node move changes both. Dependabot leaves npm dependencies alone on purpose: they move by hand, through the catalog in `pnpm-workspace.yaml`.
