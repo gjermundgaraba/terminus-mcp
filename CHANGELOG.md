@@ -5,6 +5,7 @@
 ### Changes
 
 - The container image runs Node `26.13.1`, where it ran `26.13.0`, and `engines.node` is `>=26.13.1`: the November 2026 Node security release fixes 16 CVEs, 7 of them High, in TLS and HTTP/2.
+- A failed tool call's text is the error's `message` alone, where it was the error's whole JSON; the JSON moves to `_meta["io.github.gjermundgaraba.effect-actions/error"]`. `get_screen_image`'s image block names its field in `_meta["io.github.gjermundgaraba.effect-actions/field"]`, where the key was `effect-actions/field`. Both come from `@gjermundgaraba/effect-actions` `0.38.0`. A client that parsed the old text or key reads the new ones instead.
 
 ## 0.7.2
 

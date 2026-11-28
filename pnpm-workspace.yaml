@@ -13,7 +13,7 @@ catalog:
   "@effect/platform-node": 4.1.7
   "@effect/tsgo": 0.73.7
   "@effect/vitest": 4.1.7
-  "@gjermundgaraba/effect-actions": 0.31.0
+  "@gjermundgaraba/effect-actions": 0.39.0
   effect: 4.1.7
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vite-plus: 1.8.0
