@@ -6,6 +6,9 @@
 
 - The container image runs Node `26.13.1`, where it ran `26.13.0`, and `engines.node` is `>=26.13.1`: the November 2026 Node security release fixes 16 CVEs, 7 of them High, in TLS and HTTP/2.
 - A failed tool call's text is the error's `message` alone, where it was the error's whole JSON; the JSON moves to `_meta["io.github.gjermundgaraba.effect-actions/error"]`. `get_screen_image`'s image block names its field in `_meta["io.github.gjermundgaraba.effect-actions/field"]`, where the key was `effect-actions/field`. Both come from `@gjermundgaraba/effect-actions` `0.38.0`. A client that parsed the old text or key reads the new ones instead.
+- A failed tool call also names its kind in `_meta["website.effect/toolError"]`, as Effect's `McpSchema.ToolErrorInfo` reads it: `{ "kind": "failure", "tag": "TerminusError" }` for a tool's own error and `{ "kind": "internal" }` for an unexpected one. This comes from Effect `4.2.0` and `@gjermundgaraba/effect-actions` `0.40.0`.
+- Over stdio, a line that is not JSON gets a JSON-RPC `-32700` parse error with `id: null`, where it was dropped unanswered, and JSON that is not a JSON-RPC message gets `-32600`. Blank lines are skipped, and the lines after them are still answered.
+- `terminus-mcp-http` keeps at most 10,000 MCP sessions. Past that it drops the least recently used idle session, and a request carrying that session's id gets HTTP `404`, so the client starts a new one. A session used to last until the client deleted it or the server stopped.
 
 ## 0.7.2
 
